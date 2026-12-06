@@ -1,67 +1,60 @@
-# ---------------------------------------------------------------------------
-# Source documents and received data live in Drive, not in git.
-# See 00-source/SOURCES.md and CONTRIBUTING.md.
-# ---------------------------------------------------------------------------
 
-# Office and PDF source documents (large, binary, undiffable, often confidential)
-*.docx
-*.doc
-*.dotx
-*.xlsx
-*.xls
-*.xlsm
-*.pptx
-*.ppt
-*.pdf
-
-# Raw and interim data as received — register in SOURCES.md, keep the files in Drive
-30-data/raw/**
-30-data/interim/**
-!30-data/raw/.gitkeep
 !30-data/interim/.gitkeep
-!30-data/raw/README.md
 !30-data/interim/README.md
-
+!30-data/raw/.gitkeep
+!30-data/raw/README.md
+# ---------------------------------------------------------------------------
+# Anything explicitly marked confidential
 # Archives and images
-*.zip
-*.7z
-*.tar.gz
-*.png
-*.jpg
-*.jpeg
-*.tif
-*.tiff
-*.psd
-*.ai
-
+# Environment and credentials — never commit
 # Geospatial bulk
+# OS and editor noise
+# Office and PDF source documents (large, binary, undiffable, often confidential)
+# Python
+# Raw and interim data as received — register in SOURCES.md, keep the files in Drive
+# See 00-source/SOURCES.md and CONTRIBUTING.md.
+# Source documents and received data live in Drive, not in git.
+*.7z
+*.ai
+*.bak
+*.dbf
+*.doc
+*.docx
+*.dotx
+*.gpkg
+*.jpeg
+*.jpg
+*.key
+*.pdf
+*.pem
+*.png
+*.ppt
+*.pptx
+*.psd
+*.py[cod]
 *.shp
 *.shx
-*.dbf
-*.gpkg
-
-# Anything explicitly marked confidential
+*.tar.gz
+*.tif
+*.tiff
+*.tmp
+*.xls
+*.xlsm
+*.xlsx
+*.zip
 *CONFIDENTIAL*
 *confidential*
-
-# Environment and credentials — never commit
-.env
-.env.*
 *credentials*
 *secret*
-*.key
-*.pem
-
-# Python
-__pycache__/
-*.py[cod]
-.venv/
-venv/
-.ipynb_checkpoints/
-
-# OS and editor noise
 .DS_Store
+.env
+.env.*
+.ipynb_checkpoints/
+.venv/
+30-data/interim/**
+30-data/raw/**
+90-correspondence/*.docx
 Thumbs.db
+__pycache__/
+venv/
 ~$*
-*.tmp
-*.bak
