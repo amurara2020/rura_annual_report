@@ -87,3 +87,69 @@ qualifications on the projection. What went was repetition of the same point in 
 Open in Word and press **Ctrl+A then F9** to rebuild the three field-driven lists — table of contents, list of
 figures and list of tables. Caption numbers are SEQ fields and renumber themselves; the page numbers in the three
 lists will not update until the fields are refreshed.
+
+---
+---
+
+# Second pass — table relocation and title harmonisation
+
+**6 December 2026.** Applied to `Annual_Report_FY2025-26_CLEAN.docx` (same file, updated).
+XSD validation passed · rendered at **120 pages** · **16,863 words**.
+
+## 9. Water tables moved to the annex
+
+Eight operational tables moved from §2.3.5 to a new annex section, **"Water and sanitation operational tables"**,
+each carrying its source line and a numbered caption:
+
+| Now | Table |
+|---|---|
+| Table 46 | Water Access in Areas Served by Water Access Rwanda Ltd, June 2025 and June 2026 |
+| Table 47 | Water Access Rwanda Customers by Category, FY 2024/25 and FY 2025/26 |
+| Table 48 | Water Treatment Plant Capacity and Production by Province, June 2025 and June 2026 |
+| Table 49 | Water Production and Water Supplied to the Network, FY 2024/25 and FY 2025/26 |
+| Table 50 | Water Access Rwanda Installed Production Capacity and Abstraction, FY 2024/25 and FY 2025/26 |
+| Table 51 | Water Access Rwanda Water Supplied to the Network, FY 2024/25 and FY 2025/26 |
+| Table 52 | WASAC Distribution Network Length by Period Laid, June 2026 |
+| Table 53 | Faecal Sludge Treatment Plants Outside the City of Kigali, FY 2025/26 |
+
+**§2.3.5 drops from 14 tables to 6.** The five that carry findings stay in the chapter and now have numbered
+captions of their own — water access in WASAC areas, licensed rural operations by province, WASAC customers by
+category, rural connections and billing coverage, and water supplied, billed and non-revenue water.
+
+Twenty-one blank paragraphs left behind by the moved tables were collapsed.
+
+## 10. All fourteen Water tables were uncaptioned
+
+Every table in §2.3.5 previously had only a plain title line above it and no numbered caption, so none of them
+appeared in the List of Tables. All now carry a numbered caption below the table, in the Caption style, matching
+the rest of the report. This was the single largest title inconsistency in the document.
+
+## 11. Titles harmonised document-wide
+
+| Change | Count |
+|---|---|
+| **"Trend of" / "Trends of" → "Trend in"** | 16 captions |
+| **Captions written as findings restated as titles** — e.g. *"Equipped international bandwidth grew faster (+58.7%) than bandwidth used (+33.0%)"* → *"Equipped and Used International Internet Bandwidth, FY 2024/25 and FY 2025/26"*; *"Active pay TV subscribers rose 56.2% to 193,312"* → *"Active Pay TV Subscribers, June 2025 and June 2026"*; *"Huye recorded the most radiation inspections (21)…"* → *"Radiation Inspections by District, FY 2025/26"* | 3 |
+| **Case normalised to title case** — e.g. *"Fixed telephone penetration"*, *"Vehicles with valid licenses"*, *"Water end-user tariffs, urban"*, *"Schools and Health facilities connected by district"* | 14 |
+| **Figure captions in body style given the Caption style** so they appear in the List of Figures (Figures 11, 28, 36, 43, 44, 55) | 6 |
+| **Figure 43 caption split off the sentence it was glued to** | 1 |
+| **"ICT Licenses Issued (Annex)" → "ICT Licenses Issued"** | 1 |
+
+Captions written as findings were the most important of these: they date quickly, they repeat what the chart
+already shows, and they read differently from every other caption in the report.
+
+## 12. Numbering is now clean throughout
+
+**All 121 captions are Caption-styled with SEQ fields** — none left in body text. Tables number **1 to 56** and
+figures **1 to 65**, both sequential with no gaps or duplicates. Cached field values have been pre-set so the
+numbers display correctly as soon as the document opens, before any field refresh.
+
+## 13. Still outstanding
+
+Unchanged from §7 above, plus one title item:
+
+- **Figures 57, 58 and 59** are all captioned *"Staff Gender and Age Distribution"*, the second and third
+  distinguished only by "(2)" and "(3)". These need the right titles from whoever produced the charts — naming
+  them from the outside would risk mislabelling an exhibit.
+- **Figures 53 and 56** are near-duplicates: *"Radiation Inspections by Province and Facility Type"* and
+  *"Radiation Inspections by Province"*. One is understood to be a map; the caption should say so.
