@@ -153,3 +153,70 @@ Unchanged from §7 above, plus one title item:
   them from the outside would risk mislabelling an exhibit.
 - **Figures 53 and 56** are near-duplicates: *"Radiation Inspections by Province and Facility Type"* and
   *"Radiation Inspections by Province"*. One is understood to be a map; the caption should say so.
+
+---
+---
+
+# Third pass — heading-level rule applied
+
+**6 December 2026.** `Annual_Report_FY2025-26_CLEAN.docx` updated. 119 pages · XSD validation passed · rendered.
+
+## 14. The rule
+
+**Levels 1 to 4 are numbered; below level 4, letters.**
+
+| Level | Form | Example |
+|---|---|---|
+| 1 | `2` | 2 Status of Regulated Sectors |
+| 2 | `2.2` | 2.2 STATUS OF ENERGY |
+| 3 | `2.2.2` | 2.2.2 Regulatory Environment |
+| 4 | `2.2.2.3` | 2.2.2.3 Tariffs |
+| 5 | `a.` `b.` `c.` | **a. Electricity** |
+| 6 | `i.` `ii.` `iii.` | i. WASAC Group |
+
+Letters restart under each level-4 parent; roman numerals restart under each level-5 parent.
+
+**Assumption to confirm:** the rule you gave covers level 5. Level 6 exists only inside Water §2.3.5 (seven
+headings) and has been set in roman numerals so it reads distinctly from level 5. If you would rather level 6 also
+used letters, or would rather those seven were promoted or removed, say so and it is a small change.
+
+## 15. What was inconsistent
+
+Four different conventions were in use at level 5:
+
+| Convention | Where | Example |
+|---|---|---|
+| No prefix at all | ICT, Energy, Water, Nuclear | `Electricity`, `Postal Boxes` |
+| Numbered to five levels | Water §2.3.5 | `2.3.5.1.1 Operators` |
+| Plain digits | Nuclear §2.5.4 | `1. Protecting Patients, Workers, and Communities` |
+| **Correct letters** | Energy §2.2.4.3 | `a. Fuel storage capacity` |
+
+Energy was already right. That pattern is now applied throughout.
+
+## 16. Changes made — 63 headings
+
+- **39 level-5 headings** lettered `a.` to `i.`, restarting under each parent.
+- **7 level-6 headings** set in roman numerals, restarting under each parent.
+- **9 level-4 headings carried no number at all** and have been numbered: Transport §2.4.4.1 to §2.4.4.4 and
+  §2.4.5.1, Nuclear §2.5.3.1, §2.5.4.1 and §2.5.5.1.
+- **Wording harmonised to title case on the same pass**, e.g. "Mobile money services" → "Mobile Money Services",
+  "Liquid petroleum fuels" → "Liquid Petroleum Fuels", "Trend of Fixed broadband by speed" → "Fixed Broadband by
+  Speed". Two typos fixed: "Ready Respond in an Emergency" → "Ready to Respond in an Emergency", and a trailing
+  full stop removed from a heading.
+- **One cross-reference updated**: the text referred to "(section 2.3.5.1.2)", which no longer exists under the
+  new scheme; it now reads "(section 2.3.5.1 b)".
+
+Chapters 1, 3, 4 and 5 keep unnumbered headings, which is the document's existing convention — only chapter 2 is
+numbered.
+
+## 17. Heading alignment harmonised
+
+45 headings carried direct formatting that overrode their style: 27 alignment overrides (justified or centred
+where the style is left-aligned) and 25 indent overrides. This is why, for example, "2.2.2.2 Strategic Regulatory
+Initiatives" sat centred between two left-aligned siblings. All now inherit their heading style. The centring on
+the "FY 2025/26 in Numbers" display page was left as it is.
+
+## 18. Verified
+
+A rule check over every heading in the document reports **zero violations**: no level-4 heading without a number,
+no level-5 heading without a letter, no level-6 heading without a roman numeral, and no lettering above level 4.
