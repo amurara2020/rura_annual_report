@@ -172,13 +172,13 @@ Unchanged from §7 above, plus one title item:
 | 3 | `2.2.2` | 2.2.2 Regulatory Environment |
 | 4 | `2.2.2.3` | 2.2.2.3 Tariffs |
 | 5 | `a.` `b.` `c.` | **a. Electricity** |
-| 6 | `i.` `ii.` `iii.` | i. WASAC Group |
+| 6 | `a.` `b.` `c.` | a. WASAC Group |
 
-Letters restart under each level-4 parent; roman numerals restart under each level-5 parent.
+Letters restart under each parent at both levels: level 5 restarts under each level-4 heading, level 6 under each
+level-5 heading.
 
-**Assumption to confirm:** the rule you gave covers level 5. Level 6 exists only inside Water §2.3.5 (seven
-headings) and has been set in roman numerals so it reads distinctly from level 5. If you would rather level 6 also
-used letters, or would rather those seven were promoted or removed, say so and it is a small change.
+**Confirmed:** level 6 uses letters as well, on instruction. The seven level-6 headings, all inside Water §2.3.5,
+were briefly set in roman numerals and have been changed to letters.
 
 ## 15. What was inconsistent
 
