@@ -121,3 +121,64 @@ outages rose 14.4%.
 
 **The ask:** write to the Energy department for inspections, complaints and awareness activity for FY 2025/26.
 Section 2.2.5 is ready to receive it, and once it arrives the structure is complete across all five sectors.
+
+---
+---
+
+# Full title harmonisation — what the audit found and fixed
+
+**7 December 2026.** 111 pages · validation passed · rendered.
+
+## 5. The thing in the screenshot was a structural fault, not a formatting one
+
+```
+b. Subscriptions          ← level 5
+   a. WASAC Group         ← level 6
+```
+
+A lettered heading nested inside another lettered heading reads as a contradiction, and no font or size change
+fixes that. The underlying fault was that **"WASAC Group" appeared as a heading three times**, under Subscriptions,
+under Production and Supply, and under Water Billed and Non-Revenue Water. A heading that repeats three times is
+not a section — it is a label saying which operator the next paragraph is about.
+
+**Fix: heading level 6 has been removed from the report entirely.** The seven operator headings are now bold
+labels in the text, carrying no letter:
+
+```
+b. Subscriptions
+WASAC Group
+Urban water subscriptions rose from 263,344 in 2020/21 to 472,418…
+```
+
+The document now has **five heading levels, not six**, so the rule — numbers to level 4, letters at level 5 —
+applies at exactly one lettered level. The ambiguity cannot recur.
+
+## 6. A full audit of every heading
+
+| Check | Before | After |
+|---|---|---|
+| Heading levels in use | 6 | **5** |
+| Level jumps (a child more than one level below its parent) | 0 | **0** |
+| Headings with identical text | 3 ("a. WASAC Group") | **0** |
+| ALL-CAPS headings | 5 sector banners | **0** |
+| Headings with double spaces or trailing punctuation | 1 | **0** |
+
+**The five sector banners were in capitals** — "2.2 STATUS OF ENERGY" — while the chapter banners beside them were
+in title case. Both are white-on-blue display headings, so there was no reason for them to differ. They now read
+"2.2 Status of Energy", matching the chapters. Two of them also carried double spaces inside the text and were
+split awkwardly across runs; both are now single-spaced and whole.
+
+## 7. Captions and sources
+
+| Check | Result |
+|---|---|
+| Captions below their exhibit | **119 of 119** — two were sitting above their image and have been moved |
+| Captions in the Caption style with SEQ numbering | 119 of 119 |
+| Source lines with a spaced colon ("Source : RURA") | 1, corrected |
+
+## 8. Where the report now stands on titles
+
+Every heading follows one rule, one type scale and one colour logic; every exhibit carries a numbered caption in
+the same style, below the exhibit; and no heading text repeats anywhere in the document. The remaining open items
+are the two content matters in §4 above — financial performance and the Energy compliance section — neither of
+which is an editing question.
